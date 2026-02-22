@@ -1,0 +1,6 @@
+Enter your first name: Megan
+Enter your middle name: Hoang
+Enter your last name: Tran
+
+My name is: Megan Hoang Tran
+My initials are: MHT
